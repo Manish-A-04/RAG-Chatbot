@@ -1,4 +1,4 @@
-# Advanced RAG Chatbot
+# RAG Chatbot
 
 A full-stack AI chatbot with Retrieval-Augmented Generation, built with React, FastAPI, ChromaDB, PostgreSQL, and Ollama (Phi-3).
 
